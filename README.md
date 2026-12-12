@@ -1,3 +1,7 @@
+<div align="center">
+  <img src="assets/sentia-logo.png" alt="SENTIA Logo" width="180" />
+</div>
+
 # 🧠 SENTIA — Multimodal Emotion-Aware Conversational AI
 ### *Fine-Tuned Small Language Models (SLMs) • Parameter-Efficient Adaptation (LoRA/PEFT) • Multimodal Fusion • Vector RAG*
 
